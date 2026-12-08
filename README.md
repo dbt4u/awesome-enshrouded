@@ -124,6 +124,7 @@ Together we collected these gems of freedom :gem: Please [delight us](delight-us
 1. [TH.GL: Enshrouded Companion](https://www.th.gl/apps/enshrouded) - Windows overlay with live position and a companion website with map, database, calculator, and checklists.
 1. [Enshrouded Gaming Tools: Crafting Planner](https://enshrouded.gaming.tools/tools/crafting) - Plan multiple items and track recipe steps, materials, and workstations.
 1. [ShapeForge](https://gitlab.com/shapeforge-software-group/shapeforge) - Desktop app that builds blueprints from 3D shapes and exports them for the Embervale Toolkit.
+1. [Enshrouded Builder](https://enshroudedbuilder.com/builder/) - Unofficial 1.0 skill-tree planner with shareable build links, class builds, and a Comfort/food-buff calculator.
 
 ### Mods & Embervale Toolkit
 
