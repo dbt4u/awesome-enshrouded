@@ -1,3 +1,4 @@
 scripts/sync.cmd
 /presse/
 .kanban/
+__pycache__/
