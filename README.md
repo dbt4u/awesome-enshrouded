@@ -117,6 +117,7 @@ tbd
 
 1. [Shrouded.tools](https://shrouded.tools/en/) - Bestiary, enemy susceptibility, build planner, and damage calculator.
 2. [Enshrouded Wiki: Bestiary](https://enshrouded.wiki.gg/wiki/Bestiary) - Player-maintained enemy and creature reference.
+3. [MaxDPS Enshrouded](https://maxdps.com/enshrouded/) - Unofficial reference based on extracted game files, with weapon DPS rankings, an [enemy weakness chart](https://maxdps.com/enshrouded/weakness-chart), and [unlisted patch changes](https://maxdps.com/enshrouded/patch-notes/unlisted); ad-supported.
 
 ## Build & Customize
 
@@ -141,6 +142,7 @@ tbd
 2. [TH.GL: Enshrouded Companion](https://www.th.gl/apps/enshrouded) - Windows overlay with live position and a companion website with map, database, calculator, and checklists.
 3. [Enshrouded Gaming Tools: Crafting Planner](https://enshrouded.gaming.tools/tools/crafting) - Plan multiple items and track recipe steps, materials, and workstations.
 4. [ShapeForge](https://gitlab.com/shapeforge-software-group/shapeforge) - Desktop app that builds blueprints from 3D shapes and exports them for the Embervale Toolkit.
+5. [Enshrouded Builder](https://enshroudedbuilder.com/builder/) - Unofficial skill-tree planner for 1.0 with shareable build links and level 50 example builds.
 
 ### Mods & Embervale Toolkit
 
