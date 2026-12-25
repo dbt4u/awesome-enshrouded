@@ -33,6 +33,8 @@ Together we collected these gems of freedom :gem: Please [delight us](https://co
     2. [Dedicated Servers & Admin](#dedicated-servers--admin)
     3. [Gameplay](#gameplay)
     4. [Lore](#lore)
+        1. [Official Lore](#official-lore)
+        2. [Fan Fiction](#fan-fiction)
 5. [Community & News](#community--news)
     1. [Official - Keen Games](#official---keen-games)
     2. [News & Updates](#news--updates)
@@ -302,7 +304,30 @@ tbd
 
 > Lore resources may reveal story and quest details; expect spoilers and check the game version.
 
-tbd
+#### Official Lore
+
+> The story as told in the game, its texts, and retellings of them. Only the entries on enshrouded.com come from Keen Games; the rest are unofficial.
+
+1. [World Design Team Reddit AMA recap](https://enshrouded.com/en-US/news/enshrouded-world-design-team-reddit-ama-recap) - Keen Games answers questions about the world, including the Ancients and how much time has passed.
+2. [Enshrouded Original Soundtrack](https://enshrouded.com/en-US/news/the-enshrouded-original-soundtrack-is-now-available) - Keen Games announcement of the 66-track soundtrack; some titles refer to story characters.
+3. [Enshrouded Wiki: Lore](https://enshrouded.wiki.gg/wiki/Lore) - Overview of the in-game stories by category, with locations; some 1.0 pages are still empty.
+4. [Companion for Enshrouded: Geschichten](https://enshrouded.gamevault.in/wiki/de/lore) (DE) - Alle 294 Geschichten mit Text, deutscher Vertonung und Fundort; inoffiziell, in 15 Sprachen.
+5. [Companion for Enshrouded: app](https://play.google.com/store/apps/details?id=app.companion.enshrouded) - Unofficial companion app for Android, also for [iPhone and iPad](https://apps.apple.com/us/app/companion-for-enshrouded/id6759723118); free with ads.
+6. [Shrouded.tools: wiki](https://shrouded.tools/en/wiki/) - Unofficial game reference with English lore texts, also available through an [API](https://shrouded.tools/de/api/).
+7. [The FULL Story of Enshrouded Explained](https://www.youtube.com/watch?v=MPUgbYlA1Ts) - Story summary in 24 minutes by NeddyTheNoodle.
+8. [The Timeline of Enshrouded](https://www.youtube.com/watch?v=HilL8DHr7IM) - Chronological look at the lore in 50 minutes by A Slice of Lore.
+9. [Wie Gluttal im Miasma versank](https://www.youtube.com/watch?v=Y1wkWawH6gM) (DE) - Einstündige Lore-Erzählung zum Einschlafen von Lore-Ley.
+
+#### Fan Fiction
+
+> Stories by players, not canon. The portals host fan fiction for many games; search them for Enshrouded or publish your own story there.
+
+1. [The Ashes of One Age](https://github.com/Hinneman/the-ashes-of-one-age) - Novel in progress about a Flameborn without memory, interwoven with the fall of Embervale; free to read, with story bible and outline.
+2. [Archive of Our Own: Video Games](https://archiveofourown.org/media/Video%20Games/fandoms) - Large non-profit fan fiction archive, sorted by game.
+3. [FanFiction.net: Games](https://www.fanfiction.net/game/) - Long-running fan fiction archive with a games category.
+4. [FanFiktion.de](https://www.fanfiktion.de/) (DE) - Großes deutschsprachiges Archiv mit der Rubrik Computerspiele.
+5. [Animexx: Fanfiction](https://www.animexx.de/fanfiction/) (DE) - Deutschsprachige Community für Anime, Manga und Games.
+6. [FicWad: Games](https://ficwad.com/category/4) - Smaller fan fiction archive with a games category.
 
 ## Community & News
 
