@@ -42,7 +42,9 @@ Together we collected these gems of freedom :gem: Please [delight us](https://co
     4. [Discord](#discord)
     5. [Streams & Videos](#streams--videos)
     6. [Other Link Collections](#other-link-collections)
-6. [Maintainers](#maintainers)
+6. [Obacht: Unverified Downloads](#obacht-unverified-downloads)
+7. [Contributing](#contributing)
+8. [Maintainers](#maintainers)
 
 ## Nebeltal Gilde
 
@@ -204,15 +206,6 @@ tbd
 8. [Flux: Dedicated server mods](https://runonflux.com/games/enshrouded/guides/mods) - Guide to EML mods and server-side behavior.
 9. [Survival Servers: Mods after 1.0](https://www.survivalservers.com/wiki/Enshrouded_Mods_After_the_1.0_Update) - Hosting provider's report on mod compatibility after 1.0.
 10. [Haptic: Adding mods](https://haptic.gg/support/games/enshrouded/add-mods) - Hosting guide covering file paths and mod.json.
-
-#### Obacht: Unverified Downloads
-
-> We are not sure whether the following projects are a scam or something worse. We found them while researching mods, checked them from the outside only and do **not** link them on purpose. Do not download or run them unless you can verify the source yourself.
-
-1. **Enshrouded Save Editor** (GitLab, browser) - The repository contains only a README; the editor runs on a third-party website and asks for your save files. No source code to verify the "local-first" claim.
-2. **Enshrouded Interactive Map Desktop** (GitHub) - Stars and a download badge that do not match the account; the advertised Windows app does not match the source in the repository.
-3. **Enshrouded Flame Altar Planner** (GitHub) - New account with many game "tools"; the source is a small web page, the release is a ZIP with an EXE.
-4. **enshrouded-desktop** (GitLab) - Download links point to another repository and to a telegra.ph page.
 
 ### Sparkworks & Automation
 
@@ -402,6 +395,15 @@ tbd
 ### Other Link Collections
 
 1. [enshrouded-community](https://github.com/PR3SIDENT/enshrouded-community) - Server hosting guides and files.
+
+## Obacht: Unverified Downloads
+
+> We are not sure whether the following projects are a scam or something worse. We found them while researching mods, checked them from the outside only and do **not** link them on purpose. Do not download or run them unless you can verify the source yourself.
+
+1. **Enshrouded Save Editor** (GitLab, browser) - The repository contains only a README; the editor runs on a third-party website and asks for your save files. No source code to verify the "local-first" claim.
+2. **Enshrouded Interactive Map Desktop** (GitHub) - Stars and a download badge that do not match the account; the advertised Windows app does not match the source in the repository.
+3. **Enshrouded Flame Altar Planner** (GitHub) - New account with many game "tools"; the source is a small web page, the release is a ZIP with an EXE.
+4. **enshrouded-desktop** (GitLab) - Download links point to another repository and to a telegra.ph page.
 
 ## Contributing
 
