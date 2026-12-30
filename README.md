@@ -145,6 +145,7 @@ tbd
 3. [Enshrouded Gaming Tools: Crafting Planner](https://enshrouded.gaming.tools/tools/crafting) - Plan multiple items and track recipe steps, materials, and workstations.
 4. [ShapeForge](https://gitlab.com/shapeforge-software-group/shapeforge) - Desktop app that builds blueprints from 3D shapes and exports them for the Embervale Toolkit.
 5. [Enshrouded Builder](https://enshroudedbuilder.com/builder/) - Unofficial skill-tree planner for 1.0 with shareable build links and level 50 example builds.
+6. [Games80ths: Voxel Generator](https://voxel.games80ths.de/) (DE) - Browser-based building planner in beta with ten architectural styles, step-by-step build instructions, parts list, and shareable seeds.
 
 ### Mods & Embervale Toolkit
 
