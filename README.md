@@ -32,7 +32,8 @@ Together we collected these gems of freedom :gem: Please [delight us](https://co
     1. [Find a Server](#find-a-server)
     2. [Dedicated Servers & Admin](#dedicated-servers--admin)
     3. [Gameplay](#gameplay)
-    4. [Lore](#lore)
+    4. [VR](#vr)
+    5. [Lore](#lore)
         1. [Official Lore](#official-lore)
         2. [Fan Fiction](#fan-fiction)
 5. [Community & News](#community--news)
@@ -150,6 +151,8 @@ tbd
 ### Mods & Embervale Toolkit
 
 > Community modding tools are unofficial; check current game-version compatibility, requirements, and instructions before using them.
+>
+> Looking for VR mods? See [VR](#vr).
 
 #### Mod Hubs & News
 
@@ -295,6 +298,16 @@ tbd
 > Explore Enshrouded by ways to play: survival, crafting and building, questing and story, action RPG progression, MMO-like co-op, exploration, and player-made adventures. Check each source against the current game version.
 
 1. [Hack the Minotaur: Enshrouded builds](https://hacktheminotaur.com/enshrouded/enshrouded-top-5-builds) - Collection of character build guides.
+
+### VR
+
+> VR mods are unofficial and tied to specific game builds; check for a matching release after every game update and back up your saves.
+
+1. [Enshrouded VR Mod](https://github.com/momotori01/ENSHROUDED-VR-MOD) - Room-scale VR with motion controls for melee, bow and throwing; controller modes in first or third person.
+2. [EnshroudedVR](https://github.com/ivannikoffm/EnshroudedVR) - Open-source stereo VR via OpenXR with head-tracked third-person camera, played with keyboard and mouse or gamepad; also on [Nexus Mods](https://www.nexusmods.com/enshrouded/mods/172).
+3. [PCVR Central: Enshrouded](https://pcvrcentral.com/games/enshrouded) - Overview of VR mods, headset options and compatibility.
+4. [VoodooDE VR: Enshrouded VR Mod tutorial & gameplay](https://www.youtube.com/watch?v=Rc0eLe4i4l4) - Video walkthrough with 6DoF and motion controls.
+5. [VoodooDE VR: Enshrouded VR Mod Tutorial & Gameplay](https://www.youtube.com/watch?v=F_uaFqmZ9Io) (DE) - Videoanleitung mit 6DoF und Motion Controls.
 
 ### Lore
 
